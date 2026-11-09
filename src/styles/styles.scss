@@ -15,3 +15,9 @@
   justify-content: center;
   align-items: center;
 }
+
+.divider {
+  height: 2px;
+  margin: 0.75rem 0;
+  background-color: var(--color-tertiary);
+}

@@ -1,4 +1,13 @@
 <app-ui-card title="Your Progress">
-    <p>Missed fasts remaining</p>
-    <p>Voluntary fasting goal</p>
+    <div class="progress-row">
+        <span>Missed fasts remaining</span>
+        <span> {{ missedFastingRemaining }} </span>
+    </div>
+
+    <div class="divider"></div>
+
+    <div class="progress-row">
+        <span>Voluntary fasting goal</span>
+          <span> {{ voluntaryGoal }} / {{ voluntaryComplted }} </span>
+    </div>
 </app-ui-card>

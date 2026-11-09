@@ -9,4 +9,8 @@ import { UiCardComponent } from '../../../shared/ui-card/ui-card.component';
 })
 export class ProgressCardComponent {
 
+  missedFastingRemaining = 0;
+
+  voluntaryComplted = 0;
+  voluntaryGoal = 52;
 }
