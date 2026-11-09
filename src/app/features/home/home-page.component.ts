@@ -1,9 +1,9 @@
 import { Component, OnInit } from '@angular/core';
 
 import { PrayerTimes, PrayerTimesService } from '../../core/api/prayer-times.service';
+import { IslamicContentService } from '../../core/api/islamic-content.service';
 
 import { PageHeaderComponent } from '../shared/page-header/page-header.component';
-
 
 import { CurrentTimeComponent } from './components/current-time/current-time.component';
 import { FastingActionComponent } from './components/fasting-action/fasting-action.component';
@@ -26,14 +26,14 @@ export class HomePageComponent implements OnInit {
 
   isFastingUi = false;
 
-  constructor(private prayerTimesService: PrayerTimesService) {  }
+  constructor(private prayerTimesService: PrayerTimesService, private islamicContentService: IslamicContentService) { }
 
-    ngOnInit(): void {
-      this.loadPrayerTimes();
-    }
+  ngOnInit(): void {
+    this.loadPrayerTimes();
+  }
 
-    private loadPrayerTimes(): void {
-      this.prayerTimesService
+  private loadPrayerTimes(): void {
+    this.prayerTimesService
       .getTodayPrayerTimes('Tripoli', 'LB')
       .subscribe({
         next: times => {
@@ -45,6 +45,6 @@ export class HomePageComponent implements OnInit {
           console.error('Failed to load:', error)
         }
       })
-    }
+  }
 
 }

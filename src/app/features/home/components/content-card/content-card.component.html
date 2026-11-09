@@ -1,3 +1,40 @@
 <app-ui-card>
- <p>hadith</p>
+  @if (currentContent) {
+    <div class="content-card">
+      <div class="content-type">
+        {{ currentContent.type === 'hadith' ? 'Hadith' : 'Dua' }}
+      </div>
+
+      <p
+        class="content-arabic"
+        dir="rtl"
+        lang="ar"
+      >
+        {{ currentContent.arabic }}
+      </p>
+
+      @if (
+        currentContent.type === 'dua'
+        && currentContent.transliteration
+      ) {
+        <p class="content-transliteration">
+          {{ currentContent.transliteration }}
+        </p>
+      }
+
+      <div class="divider"></div>
+
+      <p class="content-english">
+        {{ currentContent.english }}
+      </p>
+
+      <p class="content-reference">
+        {{ currentContent.reference }}
+      </p>
+    </div>
+  } @else {
+    <div class="content-loading">
+      Loading...
+    </div>
+  }
 </app-ui-card>

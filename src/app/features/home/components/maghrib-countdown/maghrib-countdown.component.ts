@@ -1,4 +1,4 @@
-import { AfterViewInit, Component, DestroyRef, ElementRef, inject, Input, NgZone, ViewChild } from '@angular/core';
+import { AfterViewInit, Component, DestroyRef, ElementRef, inject, Input, NgZone, ViewChild, afterNextRender } from '@angular/core';
 
 @Component({
   selector: 'app-maghrib-countdown',
@@ -26,11 +26,11 @@ export class MaghribCountdownComponent implements AfterViewInit {
 
   ngAfterViewInit(): void {
     this.ngZone.runOutsideAngular(() => {
-      this.animate();
+      this.animationFrameId = requestAnimationFrame(this.animate);
     });
 
     this.destroyRef.onDestroy(() => {
-      if (this.animationFrameId) {
+      if (this.animationFrameId !== undefined) {
         cancelAnimationFrame(this.animationFrameId);
       }
     });
