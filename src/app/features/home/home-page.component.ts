@@ -1,13 +1,22 @@
 import { Component, OnInit } from '@angular/core';
+
+import { PrayerTimes, PrayerTimesService } from '../../core/api/prayer-times.service';
+
 import { PageHeaderComponent } from '../shared/page-header/page-header.component';
+
+
 import { CurrentTimeComponent } from './components/current-time/current-time.component';
 import { FastingActionComponent } from './components/fasting-action/fasting-action.component';
 import { MaghribCountdownComponent } from './components/maghrib-countdown/maghrib-countdown.component';
-import { PrayerTimes, PrayerTimesService } from '../../core/api/prayer-times.service';
 import { FastingStatusComponent } from './components/fasting-status/fasting-status.component';
+import { ProgressCardComponent } from './components/progress-card/progress-card.component';
+import { ContentCardComponent } from './components/content-card/content-card.component';
+import { TasbihCardComponent } from './components/tasbih-card/tasbih-card.component';
+import { ActionsCardComponent } from './components/actions-card/actions-card.component';
+
 @Component({
   selector: 'app-home-page',
-  imports: [PageHeaderComponent, CurrentTimeComponent, FastingActionComponent, MaghribCountdownComponent, FastingStatusComponent],
+  imports: [PageHeaderComponent, CurrentTimeComponent, FastingActionComponent, MaghribCountdownComponent, FastingStatusComponent, ProgressCardComponent, ContentCardComponent, TasbihCardComponent, ActionsCardComponent],
   templateUrl: './home-page.component.html',
   styleUrl: './home-page.component.scss'
 })

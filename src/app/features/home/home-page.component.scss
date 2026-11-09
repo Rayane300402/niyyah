@@ -12,3 +12,14 @@
 .fasting-text-section{
     padding-top: 1.5rem;;
 }
+
+.home-cards-section {
+  width: 100%;
+
+  padding: 2rem var(--page-gutter);
+
+  display: flex;
+  flex-direction: column;
+
+  gap: 1rem;
+}

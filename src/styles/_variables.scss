@@ -4,6 +4,7 @@ $niyyah-secondary: #303c2f;
 $niyyah-tertiary: #556b50;
 $niyyah-text: #e8ebe9;
 $niyyah-text-secondary: #798263;
+$niyyah-card-bg: #131C15;
 
 :root {
   --color-bg: #{$niyyah-bg};
@@ -13,5 +14,6 @@ $niyyah-text-secondary: #798263;
   --color-text-primary: #{$niyyah-text};
   --color-text-secondary: #{$niyyah-text-secondary};
   --color-danger: #dc3545;
+  --color-card: #{$niyyah-card-bg};
   --page-gutter: 2.5rem;
 }
