@@ -83,7 +83,8 @@
 - [x] Build a shared page header supporting title, subtitle, and optional secondary subtitle.
 - [x] Build the shared UI button with primary, outline, danger, full-width, hover, and touch interaction states.
 - [x] Build a reusable confirmation modal with confirm/cancel actions and outside-click dismissal.
-- [ ] Build remaining shared navigation controls and reusable card foundations as screens require them.
+- [x] Build shared `ui-card` foundation for reusable bordered card containers.
+- [ ] Build additional shared navigation controls or reusable UI foundations only when repeated patterns are proven.
 - [ ] Establish consistent page loading, empty, and error states.
 - [ ] Finish typography sizing progressively as UI screens are implemented.
 
@@ -91,9 +92,9 @@
 
 - [x] Home: build current-time display and Start/End fasting action UI with reusable confirmation modal.
 - [x] Home: build temporary shared fasting-status UI state between Start/End action and status label.
-- [ ] Home: complete Fajr-to-Maghrib countdown and animated progress ring using real prayer times.
-- [ ] Home: build static fasting progress summary.
-- [ ] Home: build static Hadith/content card.
+- [x] Home: complete Fajr-to-Maghrib countdown and animated progress ring using real prayer times.
+- [x] Home: build static fasting progress summary.
+- [x] Home: build live Hadith/Dua content card using UmmahAPI and local 60-second rotation.
 - [ ] Home: build static Tasbih card.
 - [ ] Home: build Actions card and route "Plan a voluntary fast" → `/create` and "View fasting calendar" → `/calendar`.
 - [ ] Calendar: complete static calendar UI without selected-day action modal.
@@ -116,11 +117,12 @@
 
 ## Phase 8 — Optional online content, notification decisions, and polish
 
-- [ ] Choose Dua/Hadith data sources and document their content, licensing, attribution, and availability constraints.
-- [ ] Implement optional API clients and locally cached/offline content fallback.
+- [x] Choose UmmahAPI as the initial Hadith/Dua source.
+- [x] Implement Hadith/Dua API client and normalize results into the shared `IslamicContent` model.
+- [x] Filter Hadith results to `Sahih` entries and rotate loaded content locally every 60 seconds.
+- [ ] Implement local caching/offline fallback for Hadith/Dua content.
 - [x] Select AlAdhan as the initial external source for Fajr and Maghrib timings.
-- [ ] Complete AlAdhan prayer-time integration for the Home countdown.
-- [ ] Define calculation-method, user-location, timezone, offline-cache, and API-failure behavior.
+- [ ] Complete location/calculation-method/offline fallback decisions for prayer times.
 - [ ] Implement Fajr/Maghrib retrieval and local fallback/caching for the Home countdown.
 - [ ] Implement notification preferences and test platform permissions.
 - [ ] Add restrained GSAP animations to remaining screens after the core UI; prefer CSS for simple transitions.

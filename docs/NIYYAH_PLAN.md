@@ -866,6 +866,7 @@ features/shared/
 ```
 
 The floating navigation is one shared component.
+ui-card which is the overall card in every section is also a shared component.
 
 ---
 
@@ -997,21 +998,17 @@ The application must not enter Home with partially loaded essential local state.
 
 ## 11.2 Non-Essential Online Content
 
-Hadith and Dua API content is non-essential.
+Hadith and Dua content is currently retrieved through UmmahAPI.
 
-Failure to load external content must not prevent Niyyah from entering Home.
+API-specific response shapes are kept separate from the app-facing normalized `IslamicContent` model.
 
-The application may later use:
+Hadith results are filtered to include only entries graded `Sahih`.
 
-```text
-API
-↓
-optional local cache
-↓
-Home
-```
+The Home content card fetches a small content pool once, then rotates through the locally held items every 60 seconds rather than making a new API request on every rotation.
 
-A dedicated content store may be introduced later if shared API state becomes complex enough to require one.
+Hadith and Dua content remain non-essential. API failure must not prevent Home from loading.
+
+Offline caching/fallback is still pending.
 
 ---
 
@@ -1058,7 +1055,8 @@ Current work is static-first UI development. Screens should be brought close to 
 Immediate priorities:
 
 - finish the real Fajr/Maghrib countdown on Home
-- complete the remaining Home cards using static content/data
+- complete the remaining Home cards using static dummy data.
+- conetnt iis live API data, Tasabih/Actions are next.
 - wire Home quick-action routes to Calendar and Create
 - complete Calendar static UI
 - complete Create static UI
