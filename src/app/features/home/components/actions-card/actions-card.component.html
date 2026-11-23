@@ -1,4 +1,18 @@
 <app-ui-card title="Actions">
-    <p>Ploan a voluntary fast</p>
-    <p>View fastintg calendar</p>
+    <button 
+    type="button" 
+    class="action-row" 
+    (click)="goToCreate()">
+        Plan a voluntary fast
+    </button>
+
+    <div class="divider"></div>
+
+    <button 
+    type="button" 
+    class="action-row" 
+    (click)="goToCalendar()">
+        View fasting calendar
+    </button>
+
 </app-ui-card>

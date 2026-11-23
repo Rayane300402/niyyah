@@ -1,0 +1,28 @@
+.action-row {
+  width: 100%;
+  padding: 0;
+
+  border: 0;
+  background: transparent;
+
+  color: var(--color-text-primary);
+
+  font-family: var(--font-primary);
+  font-size: 1.3rem;
+  font-weight: 500;
+  text-align: left;
+
+  cursor: pointer;
+
+  transition:
+    color 140ms ease,
+    opacity 140ms ease;
+
+  &:hover {
+    color: var(--color-secondary-text);
+  }
+
+  &:active {
+    opacity: 0.75;
+  }
+}
