@@ -1,0 +1,49 @@
+.tasbih-arabic {
+  margin: 0;
+
+  color: var(--color-text-primary);
+
+  font-size: 1.5rem;
+  text-align: right;
+}
+
+.tasbih-transliteration {
+  margin: 0 0 1rem;
+
+  color: var(--color-text-tertiary);
+
+  font-size: 1.5rem;
+  font-style: italic;
+  text-transform: lowercase;
+}
+
+.tasbih-counter {
+  width: 100%;
+  
+  border: 0;
+
+  cursor: pointer;
+
+  transition:
+    filter 140ms ease,
+    transform 120ms ease;
+
+  &:hover {
+    filter: brightness(1.08);
+  }
+
+  &:active {
+    transform: scale(0.99);
+    filter: brightness(0.92);
+  }
+}
+
+.tasbih-complete {
+  text-align: center;
+
+  p {
+    margin: 0 0 1rem;
+
+    color: var(--color-text-primary);
+  }
+}

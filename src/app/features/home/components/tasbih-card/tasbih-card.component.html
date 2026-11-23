@@ -1,5 +1,43 @@
-<app-ui-card title="Tasabih">
-    <p>سُبْحَانَ ٱللهِ</p>
-    <p>subhanallah</p>
-    <p>99</p>
+<app-ui-card title="Tassabih">
+
+  @if (!isCompleted) {
+    <div class="tasbih-content">
+
+      <p
+        class="tasbih-arabic"
+        dir="rtl"
+        lang="ar"
+      >
+        {{ currentTasbih.arabic }}
+      </p>
+
+      <div class="divider"></div>
+
+      <p class="tasbih-transliteration">
+        {{ currentTasbih.transliteration }}
+      </p>
+
+      <button
+        type="button"
+        class="tasbih-counter control-button"
+        (click)="decrement()"
+      >
+        {{ count }}
+      </button>
+
+    </div>
+  } @else {
+    <div class="tasbih-complete">
+      <p>Alhamdulillah, you completed your Tassabih.</p>
+
+      <app-ui-button
+        variant="primary"
+        [fullWidth]="true"
+        (buttonClick)="restart()"
+      >
+        Repeat
+      </app-ui-button>
+    </div>
+  }
+
 </app-ui-card>

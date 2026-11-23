@@ -1,20 +1,11 @@
 .ui-button {
   width: clamp(250px, 28vw, 280px);
-  min-height: 56px;
-
-  padding: 0.75rem 1.75rem;
-
-  border-radius: 4px;
 
   display: inline-flex;
   align-items: center;
   justify-content: center;
 
   gap: 0.75rem;
-
-  font-family: var(--font-primary);
-  font-size: 1.125rem;
-  font-weight: 500;
 
   cursor: pointer;
 
@@ -41,13 +32,8 @@
     }
   }
 
-  // Variants
-
   &.ui-button-primary {
     border: 1px solid var(--color-tertiary);
-
-    background: var(--color-tertiary);
-    color: var(--color-text-primary);
   }
 
   &.ui-button-outline {
@@ -64,14 +50,7 @@
     color: var(--color-danger);
   }
 
-  // Full-width card / modal action
-
   &.ui-button-full {
     width: 100%;
-    min-height: 40px;
-
-    padding: 0.45rem 1rem;
-
-    font-size: 1rem;
   }
 }
