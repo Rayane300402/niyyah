@@ -1,1 +1,29 @@
-<p>app-settings-card works!</p>
+<app-ui-card title="App Settings">
+
+  <div class="settings-list">
+
+    @for (setting of settings; track setting.title) {
+
+      <button type="button" class="settings-row">
+
+        <span class="settings-icon">
+          <i [class]="setting.icon"></i>
+        </span>
+
+        <span class="settings-content">
+          <span class="settings-title">
+            {{ setting.title }}
+          </span>
+
+          <span class="settings-subtitle">
+            {{ setting.subtitle }}
+          </span>
+        </span>
+
+      </button>
+
+    }
+
+  </div>
+
+</app-ui-card>
