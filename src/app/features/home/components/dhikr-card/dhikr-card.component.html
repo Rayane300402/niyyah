@@ -1,0 +1,26 @@
+<app-ui-card title="Dhikr">
+
+
+    <p class="dhikr-arabic" dir="rtl" lang="ar">
+        {{ currentDhikr.arabic }}
+    </p>
+
+    <div class="divider"></div>
+
+    <p class="dhikr-transliteration">
+        {{ currentDhikr.transliteration }}
+    </p>
+
+    <button type="button" class="dhikr-counter control-button" (click)="increment()">
+        {{ count }}
+    </button>
+
+    <div class="dhikr-navigation">
+        <app-ui-button variant="outline" [fullWidth]="true" (buttonClick)="nextDhikr()">
+            Next
+            <!-- <i class="bi bi-arrow-right"></i> -->
+        </app-ui-button>
+    </div>
+
+
+</app-ui-card>

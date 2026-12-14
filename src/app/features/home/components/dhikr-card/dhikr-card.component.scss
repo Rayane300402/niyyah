@@ -1,0 +1,42 @@
+.dhikr-arabic {
+  margin: 0;
+
+  color: var(--color-text-primary);
+
+  font-size: 1.25rem;
+  text-align: right;
+}
+
+.dhikr-transliteration {
+  margin: 0 0 1rem;
+
+  color: var(--color-text-secondary);
+
+  font-size: 1rem;
+  font-style: italic;
+  text-transform: lowercase;
+}
+
+.dhikr-counter {
+  width: 100%;
+
+  border: 0;
+  cursor: pointer;
+
+  transition:
+    filter 140ms ease,
+    transform 120ms ease;
+
+  &:hover {
+    filter: brightness(1.08);
+  }
+
+  &:active {
+    transform: scale(0.99);
+    filter: brightness(0.92);
+  }
+}
+
+.dhikr-navigation {
+  margin-top: 0.75rem;
+}

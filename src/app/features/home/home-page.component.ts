@@ -13,10 +13,11 @@ import { ProgressCardComponent } from './components/progress-card/progress-card.
 import { ContentCardComponent } from './components/content-card/content-card.component';
 import { TasbihCardComponent } from './components/tasbih-card/tasbih-card.component';
 import { ActionsCardComponent } from './components/actions-card/actions-card.component';
+import { DhikrCardComponent } from './components/dhikr-card/dhikr-card.component';
 
 @Component({
   selector: 'app-home-page',
-  imports: [PageHeaderComponent, CurrentTimeComponent, FastingActionComponent, MaghribCountdownComponent, FastingStatusComponent, ProgressCardComponent, ContentCardComponent, TasbihCardComponent, ActionsCardComponent],
+  imports: [PageHeaderComponent, CurrentTimeComponent, FastingActionComponent, MaghribCountdownComponent, FastingStatusComponent, ProgressCardComponent, ContentCardComponent, TasbihCardComponent, ActionsCardComponent, DhikrCardComponent],
   templateUrl: './home-page.component.html',
   styleUrl: './home-page.component.scss'
 })
