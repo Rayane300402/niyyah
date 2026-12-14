@@ -1,1 +1,20 @@
-<p>data-card works!</p>
+<app-ui-card title="Data">
+    <div class="data-row">
+        <span>Total fasts logged</span>
+        <span> {{ totalFastsLogged }} </span>
+    </div>
+
+    <div class="divider"></div>
+
+    <div class="data-row">
+        <span>Missede days to make up</span>
+        <span> {{ missedDaysToMakeUp }} </span>
+    </div>
+
+    <div class="data-actions">
+        <app-ui-button variant="danger" [fullWidth]="true" icon="bi bi-trash">
+            Clear All Data
+        </app-ui-button>
+    </div>
+
+</app-ui-card>
